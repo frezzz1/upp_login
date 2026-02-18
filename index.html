@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVision - Авторизация</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page">
+    <main class="auth">
+        <div class="auth__container">
+            <!-- Логотип из дизайна -->
+            <div class="auth__logo">
+                <span class="auth__logo-icon">C</span>
+                <span class="auth__logo-text">CVision | <span class="auth__logo-sub">HR Panel</span></span>
+            </div>
+
+            <!-- Форма Входа -->
+            <form id="login-form" class="auth__form">
+                <h1 class="auth__title">Вход в систему</h1>
+                <p class="auth__subtitle">Введите свои данные для доступа в панель</p>
+                
+                <div class="auth__field">
+                    <label class="auth__label">Email</label>
+                    <input type="email" class="auth__input" placeholder="example@mail.com" required>
+                </div>
+                
+                <div class="auth__field">
+                    <label class="auth__label">Пароль</label>
+                    <input type="password" class="auth__input" placeholder="••••••••" required>
+                </div>
+
+                <div class="auth__actions">
+                    <label class="auth__checkbox-wrapper">
+                        <input type="checkbox" class="auth__checkbox">
+                        <span class="auth__checkbox-text">Запомнить меня</span>
+                    </label>
+                    <a href="#" class="auth__link">Забыли пароль?</a>
+                </div>
+
+                <button type="submit" class="auth__button auth__button--primary">Войти</button>
+                
+                <p class="auth__footer">
+                    Нет аккаунта? <button type="button" class="auth__link" id="show-register">Зарегистрироваться</button>
+                </p>
+            </form>
+
+            <!-- Форма Регистрации (скрыта по умолчанию) -->
+            <form id="register-form" class="auth__form auth__form--hidden">
+                <h1 class="auth__title">Регистрация</h1>
+                <p class="auth__subtitle">Создайте аккаунт для начала работы</p>
+                
+                <div class="auth__field">
+                    <label class="auth__label">Имя и Фамилия</label>
+                    <input type="text" class="auth__input" placeholder="Иван Иванов" required>
+                </div>
+
+                <div class="auth__field">
+                    <label class="auth__label">Email</label>
+                    <input type="email" class="auth__input" placeholder="example@mail.com" required>
+                </div>
+                
+                <div class="auth__field">
+                    <label class="auth__label">Пароль</label>
+                    <input type="password" class="auth__input" placeholder="Придумайте пароль" required>
+                </div>
+
+                <button type="submit" class="auth__button auth__button--primary">Создать аккаунт</button>
+                
+                <p class="auth__footer">
+                    Уже есть аккаунт? <button type="button" class="auth__link" id="show-login">Войти</button>
+                </p>
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
